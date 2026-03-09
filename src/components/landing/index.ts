@@ -1,0 +1,9 @@
+export { Header } from './Header';
+export { Hero } from './Hero';
+export { About } from './About';
+export { Programs } from './Programs';
+export { Teacher } from './Teacher';
+export { Pricing } from './Pricing';
+export { Reviews } from './Reviews';
+export { Contacts } from './Contacts';
+export { Footer } from './Footer';

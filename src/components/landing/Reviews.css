@@ -1,0 +1,131 @@
+.reviews {
+  padding: 5rem 0;
+  background-color: var(--color-bg-light);
+}
+
+.reviews__container {
+  max-width: 800px;
+}
+
+.reviews__title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.reviews__slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.reviews__track {
+  flex: 1;
+  overflow: hidden;
+}
+
+.reviews__card {
+  display: none;
+  padding: 2rem;
+  background-color: var(--color-bg-white);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.5s ease;
+}
+
+.reviews__card--active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reviews__rating {
+  color: var(--color-accent-gold);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.reviews__text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--color-text-dark);
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+.reviews__author {
+  text-align: center;
+}
+
+.reviews__author strong {
+  display: block;
+  font-size: 1.1rem;
+  color: var(--color-wood-dark);
+  margin-bottom: 0.25rem;
+}
+
+.reviews__author span {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.reviews__arrow {
+  background: none;
+  border: 2px solid var(--color-wood-medium);
+  color: var(--color-wood-dark);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.reviews__arrow:hover {
+  background-color: var(--color-wood-medium);
+  color: var(--color-text-light);
+}
+
+.reviews__dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.reviews__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--color-wood-medium);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.reviews__dot--active {
+  background-color: var(--color-accent);
+  transform: scale(1.2);
+}
+
+@media (max-width: 600px) {
+  .reviews__arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 1.2rem;
+  }
+}
