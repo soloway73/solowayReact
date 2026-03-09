@@ -1,4 +1,4 @@
-import './Hero.css';
+import "./Hero.css";
 
 export function Hero() {
   return (
@@ -8,14 +8,15 @@ export function Hero() {
         <h1 className="hero__title">
           Индивидуальные уроки гитары в Ульяновске
         </h1>
-        <p className="hero__subtitle">
-          Ваш путь к музыке в комфортном ритме
-        </p>
+        <p className="hero__subtitle">Ваш путь к музыке в комфортном ритме</p>
         <p className="hero__description">
-          Студия индивидуальных занятий для тех, кто ценит личный подход, 
-          уютную атмосферу и настоящий профессионализм
+          Студия индивидуальных занятий для тех, кто ценит личный подход, уютную
+          атмосферу и настоящий профессионализм
         </p>
-        <a href="#contacts" className="hero__button">
+        <a
+          href="https://yandex.ru/business/widget/request/company/224925750568"
+          className="hero__button"
+        >
           Записаться на пробный урок
         </a>
         <div className="hero__features">

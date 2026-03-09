@@ -4,7 +4,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, var(--color-wood-dark) 0%, var(--color-wood-medium) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--color-wood-dark) 0%,
+    var(--color-wood-medium) 100%
+  );
   overflow: hidden;
 }
 
@@ -89,6 +93,9 @@
 }
 
 @media (max-width: 768px) {
+  .hero {
+    padding-top: 60px;
+  }
   .hero__features {
     flex-direction: column;
     gap: 1rem;
@@ -96,5 +103,11 @@
 
   .hero__feature {
     justify-content: center;
+  }
+}
+
+@media (max-width: 406px) {
+  .hero {
+    padding-top: 90px;
   }
 }

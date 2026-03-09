@@ -23,27 +23,16 @@
   justify-content: center;
 }
 
-.teacher__photo-placeholder {
-  width: 280px;
-  height: 280px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--color-wood-medium) 0%, var(--color-wood-dark) 100%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-text-light);
+.teacher__image {
+  width: 100%;
+  height: 100%;
+  /* border-radius: 50%; */
+  object-fit: cover;
+  object-position: center;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
-}
-
-.teacher__photo-placeholder span {
-  font-size: 4rem;
-  margin-bottom: 0.5rem;
-}
-
-.teacher__photo-placeholder p {
-  font-size: 0.9rem;
-  opacity: 0.8;
+  /* image-rendering: -webkit-optimize-contrast; */
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
 }
 
 .teacher__info {

@@ -19,6 +19,7 @@
 }
 
 .programs__card {
+  text-align: center;
   padding: 2rem;
   background-color: var(--color-bg-light);
   border-radius: 12px;

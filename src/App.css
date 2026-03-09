@@ -13,24 +13,24 @@
   --color-green: #2d5016;
   --color-graphite: #3a3a3a;
   --color-terracotta: #c15c3a;
-  
+
   /* Акцентные цвета */
   --color-accent: #c15c3a;
   --color-accent-hover: #a64a2b;
   --color-accent-gold: #d4a574;
-  
+
   /* Фоновые цвета */
   --color-bg-white: #ffffff;
   --color-bg-light: #f5f0e8;
-  
+
   /* Цвета текста */
   --color-text-dark: #2d2d2d;
   --color-text-light: #ffffff;
   --color-text-muted: #6b6b6b;
-  
+
   /* Шрифты */
-  --font-serif: 'Georgia', 'Times New Roman', serif;
-  --font-sans: 'Segoe UI', 'Roboto', 'Helvetica', sans-serif;
+  --font-serif: "Georgia", "Times New Roman", serif;
+  --font-sans: "Segoe UI", "Roboto", "Helvetica", sans-serif;
 }
 
 /* Сброс стилей */
@@ -73,7 +73,7 @@ body {
 }
 
 .section-title::after {
-  content: '';
+  content: "";
   display: block;
   width: 60px;
   height: 3px;
@@ -90,7 +90,7 @@ a {
 }
 
 a:hover {
-  color: var(--color-accent-hover);
+  color: var(--color-text-dark);
 }
 
 /* Кнопки */
@@ -104,7 +104,7 @@ button {
   html {
     scroll-behavior: auto;
   }
-  
+
   * {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;

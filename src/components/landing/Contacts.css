@@ -13,14 +13,13 @@
 }
 
 .contacts__content {
-  display: grid;
-  gap: 2.5rem;
   margin-bottom: 3rem;
 }
 
 .contacts__info {
   display: grid;
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
 }
 
 .contacts__item {
@@ -82,42 +81,6 @@
   text-decoration: none;
 }
 
-.contacts__map {
-  display: flex;
-  justify-content: center;
-}
-
-.contacts__map-placeholder {
-  width: 100%;
-  max-width: 400px;
-  height: 300px;
-  background: linear-gradient(135deg, var(--color-wood-medium) 0%, var(--color-wood-dark) 100%);
-  border-radius: 16px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-text-light);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
-}
-
-.contacts__map-placeholder span {
-  font-size: 4rem;
-  margin-bottom: 0.5rem;
-}
-
-.contacts__map-placeholder p {
-  font-size: 1rem;
-  margin-bottom: 1rem;
-  opacity: 0.9;
-}
-
-.contacts__map-link {
-  color: var(--color-accent-gold);
-  text-decoration: underline;
-  font-size: 0.9rem;
-}
-
 .contacts__cta {
   text-align: center;
   padding: 2.5rem;
@@ -156,12 +119,7 @@
 }
 
 @media (min-width: 768px) {
-  .contacts__content {
-    grid-template-columns: 1fr 1fr;
-    align-items: start;
-  }
-
   .contacts__info {
-    gap: 1rem;
+    gap: 1.25rem;
   }
 }

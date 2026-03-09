@@ -1,26 +1,30 @@
-import './Programs.css';
+import "./Programs.css";
 
 export function Programs() {
   const programs = [
     {
-      icon: '👨‍🎓',
-      title: 'Для взрослых',
-      description: 'Научитесь играть любимые песни в любом возрасте. Снимите стресс и реализуйте творческий потенциал.',
+      icon: "👨‍🎓",
+      title: "Для взрослых",
+      description:
+        "Научитесь играть любимые песни в любом возрасте. Снимите стресс и реализуйте творческий потенциал.",
     },
     {
-      icon: '👦',
-      title: 'Для детей',
-      description: 'Качественное дополнительное образование для детей и подростков от 7 до 17 лет.',
+      icon: "👦",
+      title: "Для детей",
+      description:
+        "Качественное дополнительное образование для детей и подростков от 10 до 17 лет.",
     },
     {
-      icon: '🎵',
-      title: 'С нуля',
-      description: 'Никогда не держали гитару? Начнём с основ и постепенно придём к любимым композициям.',
+      icon: "🎵",
+      title: "С нуля",
+      description:
+        "Никогда не держали гитару? Начнём с основ и постепенно придём к любимым композициям.",
     },
     {
-      icon: '🎸',
-      title: 'Повышение мастерства',
-      description: 'Уже играете? Помогем выйти на новый уровень: техника, теория, импровизация.',
+      icon: "🎸",
+      title: "Повышение мастерства",
+      description:
+        "Уже играете? Помогем выйти на новый уровень: техника, теория, импровизация.",
     },
   ];
 
@@ -33,7 +37,9 @@ export function Programs() {
             <div key={index} className="programs__card">
               <span className="programs__card-icon">{program.icon}</span>
               <h3 className="programs__card-title">{program.title}</h3>
-              <p className="programs__card-description">{program.description}</p>
+              <p className="programs__card-description">
+                {program.description}
+              </p>
             </div>
           ))}
         </div>
