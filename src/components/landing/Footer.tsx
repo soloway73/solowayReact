@@ -1,4 +1,4 @@
-import './Footer.css';
+import "./Footer.css";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -11,7 +11,7 @@ export function Footer() {
             <span className="footer__logo-icon">🎸</span>
             <span className="footer__logo-text">Гитарный кабинет</span>
           </div>
-          
+
           <div className="footer__links">
             <a href="#about">О нас</a>
             <a href="#programs">Программы</a>
@@ -19,9 +19,9 @@ export function Footer() {
             <a href="#contacts">Контакты</a>
           </div>
         </div>
-        
+
         <div className="footer__bottom">
-          <p>© {currentYear} Гитарный кабинет. Все права защищены.</p>
+          <p>{currentYear} Гитарный кабинет.</p>
           <p>г. Ульяновск, ул. Лесная, 10а</p>
         </div>
       </div>

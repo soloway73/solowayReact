@@ -12,7 +12,9 @@ export function Contacts() {
               <span className="contacts__icon">📍</span>
               <div>
                 <h3>Адрес</h3>
-                <p>г. Ульяновск, ул. Лесная, 10а</p>
+                <a href="https://yandex.ru/profile/224925750568?lang=ru&source=wizbiz_new_map_single&mode=routes&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D224925750568&type=auto&profile-mode=1&no-distribution=1&rtext=54.325199%2C48.380382~54.330061%2C48.389127">
+                  г. Ульяновск, ул. Лесная, 10а
+                </a>
               </div>
             </div>
 
