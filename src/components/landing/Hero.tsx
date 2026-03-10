@@ -5,9 +5,7 @@ export function Hero() {
     <section className="hero">
       <div className="hero__overlay"></div>
       <div className="container hero__content">
-        <h1 className="hero__title">
-          Индивидуальные уроки гитары в&nbsp;Ульяновске
-        </h1>
+        <h1 className="hero__title">Преподаватель гитары в&nbsp;Ульяновске</h1>
         <p className="hero__subtitle">Ваш путь к музыке в комфортном ритме</p>
         <p className="hero__description">
           Студия индивидуальных занятий для тех, кто ценит личный подход, уютную

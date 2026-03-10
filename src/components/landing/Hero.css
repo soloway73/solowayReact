@@ -10,7 +10,7 @@
     var(--color-wood-medium) 100%
   );
   background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.9)),
-    url("../../../public/kollage1600light.webp");
+    url("/kollage1600light.webp");
   background-size: contain;
   background-position: center;
   overflow: hidden;
