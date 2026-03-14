@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Header } from './components/landing/Header';
 import { Hero } from './components/landing/Hero';
 import { About } from './components/landing/About';
@@ -7,12 +8,21 @@ import { Pricing } from './components/landing/Pricing';
 import { Reviews } from './components/landing/Reviews';
 import { Contacts } from './components/landing/Contacts';
 import { Footer } from './components/landing/Footer';
+import { Metronome } from './components/Metronome';
 import './App.css';
 
+type Page = 'landing' | 'metronome';
+
 function App() {
+  const [currentPage, setCurrentPage] = useState<Page>('landing');
+
+  if (currentPage === 'metronome') {
+    return <Metronome />;
+  }
+
   return (
     <>
-      <Header />
+      <Header onNavigateMetronome={() => setCurrentPage('metronome')} />
       <main>
         <Hero />
         <About />

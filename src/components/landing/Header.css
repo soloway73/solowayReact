@@ -45,6 +45,8 @@
   font-size: 0.95rem;
   font-weight: 500;
   transition: color 0.2s ease;
+  margin-top: auto;
+  margin-bottom: auto;
 }
 
 .header__link:hover {
@@ -67,6 +69,27 @@
   height: 2px;
   background-color: var(--color-text-dark);
   transition: 0.3s;
+}
+
+.header__metronome-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--color-accent);
+  color: var(--color-cream);
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.header__metronome-btn:hover {
+  background-color: var(--color-accent-gold);
+  color: var(--color-wood-dark);
 }
 
 @media (max-width: 948px) {

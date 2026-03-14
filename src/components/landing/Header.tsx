@@ -1,7 +1,11 @@
 import { useState } from 'react';
 import './Header.css';
 
-export function Header() {
+interface HeaderProps {
+  onNavigateMetronome?: () => void;
+}
+
+export function Header({ onNavigateMetronome }: HeaderProps) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const navLinks = [
@@ -32,6 +36,15 @@ export function Header() {
               {link.label}
             </a>
           ))}
+          <button
+            className="header__metronome-btn"
+            onClick={() => {
+              setIsMenuOpen(false);
+              onNavigateMetronome?.();
+            }}
+          >
+            🎵 Метроном
+          </button>
         </nav>
 
         <button

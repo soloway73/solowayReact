@@ -1,0 +1,464 @@
+.metronome {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.metronome__container {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 40px 32px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+.metronome__title {
+  font-family: var(--font-heading);
+  color: #333333;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  margin-bottom: 32px;
+}
+
+.metronome__display {
+  background: #f0f0f0;
+  border-radius: 12px;
+  padding: 32px 24px;
+  margin-bottom: 32px;
+  color: #333333;
+}
+
+.metronome__bpm {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.metronome__bpm-value {
+  font-size: clamp(3rem, 10vw, 5rem);
+  font-weight: 700;
+  font-family: var(--font-heading);
+  line-height: 1;
+  color: #222222;
+}
+
+.metronome__bpm-label {
+  font-size: 1rem;
+  color: #666666;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.metronome__beats {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.metronome__beat {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #cccccc;
+  transition: background-color 0.1s ease, transform 0.1s ease;
+}
+
+.metronome__beat--active {
+  background: #4a90d9;
+  transform: scale(1.2);
+}
+
+.metronome__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.metronome__control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.metronome__label {
+  font-size: 0.875rem;
+  color: #555555;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  text-align: left;
+  padding-left: 4px;
+}
+
+.metronome__bpm-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.metronome__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 2px solid #dddddd;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #333333;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.metronome__btn:hover {
+  background: #f5f5f5;
+  border-color: #cccccc;
+}
+
+.metronome__btn--active {
+  background: #4a90d9;
+  color: #ffffff;
+  border-color: #4a90d9;
+}
+
+.metronome__btn--tempo {
+  min-width: 48px;
+  height: 48px;
+  font-size: 1.5rem;
+  padding: 0;
+}
+
+.metronome__btn--signature {
+  flex: 1;
+  padding: 12px 16px;
+}
+
+.metronome__btn--tap {
+  width: 100%;
+  padding: 12px 20px;
+}
+
+.metronome__slider {
+  flex: 1;
+  height: 48px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: #f0f0f0;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+}
+
+.metronome__slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  background: #4a90d9;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.metronome__slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+.metronome__slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  background: #4a90d9;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.1s ease;
+}
+
+.metronome__slider::-moz-range-thumb:hover {
+  transform: scale(1.1);
+}
+
+.metronome__bpm-input-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  padding: 8px 0;
+}
+
+.metronome__bpm-input {
+  width: 100px;
+  padding: 12px 16px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-align: center;
+  border: 2px solid #dddddd;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #333333;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.metronome__bpm-input:focus {
+  border-color: #4a90d9;
+}
+
+.metronome__bpm-input-label {
+  font-size: 0.875rem;
+  color: #666666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.metronome__btn--play {
+  width: 100%;
+  padding: 16px 24px;
+  font-size: 1.25rem;
+  background: #4a90d9;
+  border-color: #4a90d9;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.metronome__btn--play:hover {
+  background: #3a7bc8;
+  border-color: #3a7bc8;
+}
+
+.metronome__btn--playing {
+  background: #666666;
+  border-color: #666666;
+}
+
+.metronome__icon {
+  font-size: 1.2em;
+}
+
+.metronome__back {
+  display: inline-block;
+  color: #666666;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+  padding: 8px 0;
+}
+
+.metronome__back:hover {
+  color: #4a90d9;
+}
+
+/* Tablet styles */
+@media (max-width: 768px) {
+  .metronome {
+    padding: 24px 16px;
+  }
+
+  .metronome__container {
+    padding: 32px 24px;
+  }
+
+  .metronome__display {
+    padding: 24px 20px;
+  }
+
+  .metronome__controls {
+    gap: 20px;
+  }
+
+  .metronome__btn--tempo {
+    min-width: 44px;
+    height: 44px;
+  }
+
+  .metronome__slider {
+    height: 44px;
+  }
+
+  .metronome__btn--signature {
+    padding: 10px 12px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Mobile styles */
+@media (max-width: 480px) {
+  .metronome {
+    padding: 16px 12px;
+    min-height: auto;
+    padding-top: 70px;
+    padding-bottom: 40px;
+  }
+
+  .metronome__container {
+    padding: 20px 16px;
+    border-radius: 12px;
+  }
+
+  .metronome__title {
+    font-size: 1.25rem;
+    margin-bottom: 16px;
+  }
+
+  .metronome__display {
+    padding: 16px 12px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+  }
+
+  .metronome__bpm {
+    margin-bottom: 12px;
+    gap: 6px;
+  }
+
+  .metronome__bpm-value {
+    font-size: 2.5rem;
+  }
+
+  .metronome__bpm-label {
+    font-size: 0.75rem;
+  }
+
+  .metronome__beats {
+    gap: 8px;
+  }
+
+  .metronome__beat {
+    width: 12px;
+    height: 12px;
+  }
+
+  .metronome__controls {
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .metronome__control-group {
+    gap: 8px;
+  }
+
+  .metronome__label {
+    font-size: 0.75rem;
+    padding-left: 2px;
+  }
+
+  .metronome__bpm-controls {
+    gap: 6px;
+  }
+
+  .metronome__btn {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+
+  .metronome__btn--tempo {
+    min-width: 36px;
+    height: 36px;
+    font-size: 1.1rem;
+  }
+
+  .metronome__slider {
+    height: 36px;
+  }
+
+  .metronome__slider::-webkit-slider-thumb {
+    width: 18px;
+    height: 18px;
+  }
+
+  .metronome__slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+  }
+
+  .metronome__time-signature {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+  }
+
+  .metronome__btn--signature {
+    padding: 8px 4px;
+    font-size: 0.75rem;
+  }
+
+  .metronome__btn--tap {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+  }
+
+  .metronome__bpm-input-group {
+    gap: 6px;
+    padding: 4px 0;
+  }
+
+  .metronome__bpm-input {
+    width: 70px;
+    padding: 8px 10px;
+    font-size: 1rem;
+  }
+
+  .metronome__bpm-input-label {
+    font-size: 0.7rem;
+  }
+
+  .metronome__btn--play {
+    padding: 12px 16px;
+    font-size: 1rem;
+    margin-bottom: 16px;
+  }
+
+  .metronome__back {
+    font-size: 0.85rem;
+  }
+}
+
+/* iPhone SE and similar small screens */
+@media (max-height: 667px) and (max-width: 375px) {
+  .metronome {
+    padding-top: 60px;
+    padding-bottom: 20px;
+  }
+
+  .metronome__container {
+    padding: 16px 12px;
+  }
+
+  .metronome__title {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+  }
+
+  .metronome__display {
+    padding: 12px 10px;
+    margin-bottom: 12px;
+  }
+
+  .metronome__bpm-value {
+    font-size: 2rem;
+  }
+
+  .metronome__controls {
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .metronome__btn--play {
+    padding: 10px 14px;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+  }
+}
